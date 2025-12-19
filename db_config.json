@@ -1,0 +1,58 @@
+{
+  "comment": "Database connection configuration - Update as needed",
+  "bitbucket": {
+    "base_url": "https://bitbucket.neogov.com/projects/HIG/repos/highline/pull-requests",
+    "username": "Your User Name",
+    "password": "Your Password",
+    "comment": "Leave username/password empty to skip PR lookup. Fill in your Bitbucket credentials to enable PR information display."
+  },
+  "search_paths": {
+    "default": {
+      "name": "Default Database Folder",
+      "path": ".",
+      "comment": "Use '.' for project root, or specify a relative/absolute path to your database scripts folder"
+    }
+  },
+  "databases": {
+    "local": {
+      "name": "Local DB",
+      "user": "p2k",
+      "password": "p2k",
+      "schema": "P2K",
+      "host": "localhost",
+      "port": 1521,
+      "service_name": "ORCL",
+      "protocol": "tcp"
+    },
+    "qa1": {
+      "name": "QA1",
+      "user": "p2k",
+      "password": "p2k",
+      "schema": "P2K",
+      "host": "qa-oracledb02.neogov.net",
+      "port": 2484,
+      "service_name": "hrmsdb",
+      "protocol": "tcps"
+    },
+    "legacydb01": {
+      "name": "Legacy db01",
+      "user": "p2k",
+      "password": "p2k",
+      "schema": "P2K",
+      "host": "hlh-dev01-db01",
+      "port": 1521,
+      "service_name": "db01dev1",
+      "protocol": "tcp"
+    },
+    "stg2": {
+      "name": "STG2",
+      "user": "p2k",
+      "password": "p2k",
+      "schema": "P2K",
+      "host": "stg2-oracledb01.neogov.net",
+      "port": 2484,
+      "service_name": "hrmsdb",
+      "protocol": "tcps"
+    }
+  }
+}

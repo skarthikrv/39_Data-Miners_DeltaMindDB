@@ -1,0 +1,11 @@
+Database Script Search Results
+================================================================================
+
+
+================================================================================
+File: C:\HRIS-REPO\highline\Database\manual\database_setup\DDL_PVN_20221031.sql
+================================================================================
+Line    36: PROMPT CREATE TABLE P2K_PR_VENDORS WHEN TABLE NOT EXIST;;
+Line    46: 'CREATE TABLE "P2K"."P2K_PR_VENDORS"
+Line   144: ON P2K_PR_VENDORS [UPDATE statement from line 143]
+Line   259: ON P2K_PR_VENDORS [UPDATE statement from line 258]

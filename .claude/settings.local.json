@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install requests)",
+      "Bash(start_deltamind_db.bat)",
+      "Bash(pip install keyring)",
+      "Bash(claude mcp add --help:*)",
+      "Bash(claude mcp list)",
+      "Bash(pip install:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 5 python search_web_app.py)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(xargs kill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr :5001)",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

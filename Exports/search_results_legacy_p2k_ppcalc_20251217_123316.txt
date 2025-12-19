@@ -1,0 +1,157 @@
+Bitbucket Search Results
+================================================================================
+
+Search Term: p2k_ppcalc
+Search Type: literal
+Branch: develop-highline
+Mode: legacy
+Folder: 04_stored_procedures/20_packages
+
+Total Matches: 89
+Files Matched: 9
+
+================================================================================
+
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/Custom/P2K_PPUF13FLEG.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/Custom/P2K_PPUF13FLEG.sql?at=refs/heads/develop-highline
+Modified By: Katherine HuiI-Durnford
+================================================================================
+Line     0: p2k_ppcalc.net_pay_split(k_pph.id ,k_ppl.id);
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/Custom/P2K_PPUF13LOAD.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/Custom/P2K_PPUF13LOAD.sql?at=refs/heads/develop-highline
+Modified By: Augustin Juricic
+================================================================================
+Line     0: p2k_ppcalc.net_pay_split(k_pph.id ,k_ppl.id);
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PFGEN.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PFGEN.sql?at=refs/heads/develop-highline
+Modified By: James Aiken
+================================================================================
+Line     0: p2k_ppcalc.k_tax_server_name := 'HLSERVER';
+Line     0: p2k_ppcalc.k_tax_server_name := 'VtxServer';
+Line     0: --p2k_ppcalc.k_tax_server_name := 'HLSERVER';  -- (RD) commented out 20091130
+Line     0: --    SMERL('UFCALC Version Date: 21-Aug-2013 HLSERVER Type ==> '||p2k_ppcalc.k_tax_server_name,0);  --JA20140415
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PMGEN.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PMGEN.sql?at=refs/heads/develop-highline
+Modified By: Selvakarthik Velusamy
+================================================================================
+Line     0: ||', k_thread_max='||p2k_ppcalc.k_thread_max
+Line     0: ||', k_thread_max='||p2k_ppcalc.k_thread_max
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PPAMTS.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PPAMTS.sql?at=refs/heads/develop-highline
+Modified By: Srujan Taticherla
+================================================================================
+Line     0: --                      Added code to search if there are pays in the same pay period with different payroll. k_pays_in_period is derived from P2K_PPCALC and
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: -- k_pays_in_period is set in P2K_PPCALC and is selecting pays in same period and same payroll
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: p2k_ppcalc.k_timer_context := 'SPPCCTD';
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+Line     0: v_filter_fed_length  := p2k_ppamts.k_filter_fed_length;  -- set in P2K_PPCALC, by Country
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PPCGEN.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PPCGEN.sql?at=refs/heads/develop-highline
+Modified By: Monica Gideon
+================================================================================
+Line     0: -- CK20221102 return to P2K_PPCALC
+Line     0: p2k_ppcalc.k_ste_status := '99';
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PPCALC.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PPCALC.sql?at=refs/heads/develop-highline
+Modified By: Selvakarthik Velusamy
+================================================================================
+Line     0: CREATE OR REPLACE PACKAGE           "P2K_PPCALC" IS
+Line     0: CREATE OR REPLACE PACKAGE BODY           "P2K_PPCALC" IS
+Line     0: --                     - P2K_PPCALC_spec.sql, P2K_PPCALC_body.sql, P2K_SPPGIRUN.sql, P2K_SPPGCPRN.sql, P2K_SPPGTPAY.sql
+Line     0: --                      PR#-00671: *** WARNING *** P2K_PPCALC PROCESS_LINES is missing ALPT_ID for Pay
+Line     0: --                    - Problem was P2K_PPCALC.insuf_net_pay procedure did not pass pay_point_task to User_Calc
+Line     0: --                    - When P2K_PPCALC is calling update_pay_amounts, it needs to pass pay_point_task
+Line     0: --                    - need to put p2k_ppamts.load_elements in P2K_PPCALC to init Element up front
+Line     0: -- 20130219-CK-#47631 - P2K_PPCALC will not be released in general Symmetry release, repeat IPRLU logic in P2K_PPUGEN.Default_IPRLU
+Line     0: -- 20080327-CK-#00000 - Call Quantum in P2K_PPUGEN so P2K_PPCALC can be released to US L and Q Series
+Line     0: ', k_thread_max='||p2k_ppcalc.k_thread_max||
+Line     0: -- p2k_ppcalc.k_ippp_trace_exist := 'N';
+Line     0: p2k_ppcalc.k_ippp_trace_exist := 'Y';
+Line     0: IF nvl(p2k_ppcalc.k_ippp_trace_exist,'N') = 'Y' THEN      -- CK20160704  for Multi-Thread
+Line     0: 'k_thread_max='||p2k_ppcalc.k_thread_max
+Line     0: p2k_ppcalc.k_original_exception_level := '0'; -- (RD) 20150520
+Line     0: IF p2k_ppcalc.k_mfn_id IS NULL THEN
+Line     0: INTO   p2k_ppcalc.k_mfn_id
+Line     0: --                p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+Line     0: '-- P2K_PPCALC Version: '||v_version||', Software Release: '||P2K_SMCV);
+Line     0: -- 20140122-CK-#48271 - In IPPP ?82-Insufficient Earnings? pay point, P2K_PPCALC Usercalc values are not being stored.
+Line     0: --   p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(1),p2k_ppamts.k_gross,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(1),p2k_ppamts.k_gross,'Final Net Pay', '31'); -- CK20140122
+Line     0: --   p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay', '31'); -- CK20140122
+Line     0: --  p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(3),p2k_ppamts.k_net,'Final Net Pay', '31' );       -- CK20140122
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(3),p2k_ppamts.k_net,'Final Net Pay', '31' );
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(9),v_negative_net,'Final Net Pay', '31' );
+Line     0: -- 20140122-CK-#48271 - In IPPP ?82-Insufficient Earnings? pay point, P2K_PPCALC Usercalc values are not being stored.
+Line     0: --   p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(1),p2k_ppamts.k_gross,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(1),p2k_ppamts.k_gross,'Final Net Pay', '31'); -- CK20140122
+Line     0: --   p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay', '31'); -- CK20140122
+Line     0: --  p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(2),p2k_ppamts.k_deductions,'Final Net Pay' );      -- (RD) 20091231
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(3),p2k_ppamts.k_net,'Final Net Pay', '31' );       -- CK20140122
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(3),p2k_ppamts.k_net,'Final Net Pay', '31' );
+Line     0: p2k_ppcalc.update_pay_amounts  (p_ppl_id,p2k_ppamts.k_pc_usage(9),v_negative_net,'Final Net Pay', '31' );
+Line     0: p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+Line     0: p2k_pmgen.k_context_1,p2k_pmgen.k_context_2,NULL,NULL,'P2K_PPCALC Version: '||v_version||
+Line     0: IF  nvl(p2k_ppcalc.k_ste_status,' ') <> '00' THEN       -- CK20101125
+Line     0: END IF;  -- nvl(p2k_ppcalc.k_ste_status,'00')
+Line     0: --     p2k_ppcalc.validate_demographics;
+Line     0: p2k_ppcalc.validate_demographics;
+Line     0: p2k_ppcalc.k_thread_max := 0;
+Line     0: IF p2k_smrpf('UPCALC','DB PRCSS THREADS', p2k_ppcalc.k_thread_max, v_preference_name) THEN
+Line     0: 'INITPRN_MT, IMFN UPCALC [DB PRCSS THREADS] p2k_ppcalc.k_thread_max='||p2k_ppcalc.k_thread_max);
+Line     0: --  p2k_ppcalc.k_ippp_trace_exist := 'N';   -- CK20160704
+Line     0: 'To p2k_ppcalc.update_payrun_totals, k_thread_status='||k_thread_status);
+Line     0: p2k_ppcalc.update_payrun_totals(v_prn_id);
+Line     0: p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+Line     0: p2k_ppcalc.sppgirun(p_prn_id, k_thread_status);    -- CK20110621
+Line     0: p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+Line     0: p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+Line     0: p2k_ppcalc.k_original_exception_level := v_exception_level; -- (RD) 20150520
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PPCTAX.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PPCTAX.sql?at=refs/heads/develop-highline
+Modified By: Monica Gideon
+================================================================================
+Line     0: 'UPCALC k_user_comment='||p2k_ppcalc.k_user_comment);
+Line     0: IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE') <> 0  OR  p2k_pmgen.k_trace_level > '0' THEN    --SK20230608
+Line     0: IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE_9') <> 0 THEN --SK20230608
+Line     0: END IF; --        IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE_9') <> 0 THEN SK20230608
+Line     0: END IF; --  INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE') <> 0  or 1=1 THEN    --SK20230608
+Line     0: IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE') <> 0  OR  p2k_pmgen.k_trace_level > '0' THEN    --SK20230608
+Line     0: IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE_9') <> 0 THEN --SK20230608
+Line     0: END IF; --        IF INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE_9') <> 0 THEN SK20230608
+Line     0: END IF; --  INSTR(UPPER(p2k_ppcalc.k_user_comment),'CPP_TRACE') <> 0  or 1=1 THEN    --SK20230608
+
+================================================================================
+File: Database/04_stored_procedures/20_packages/P2K_PPUGEN.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/04_stored_procedures/20_packages/P2K_PPUGEN.sql?at=refs/heads/develop-highline
+Modified By: Selvakarthik Velusamy
+================================================================================
+Line     0: --                    - need to put p2k_ppamts.load_elements in P2K_PPCALC to init Element up front
+Line     0: -- 20130219-CK-#47631 - P2K_PPCALC will not be released in general Symmetry release, repeat IPRLU logic in P2K_PPUGEN.Default_IPRLU
+Line     0: p2k_ppugen.k_payrule.ust_reciprocation := p2k_ppcalc.k_us_tax_recip;
+Line     0: smerl('IPRLU Reciprocity is not set up, use IMST [US TAX RECIP]: '||p2k_ppcalc.k_us_tax_recip||' '||
+Line     0: p2k_smglx('X_UST_RECIPROCATION',p2k_ppcalc.k_us_tax_recip));

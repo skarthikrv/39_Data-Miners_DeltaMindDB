@@ -1,0 +1,105 @@
+Database Script Search Results
+================================================================================
+
+
+================================================================================
+File: C:\neogov\highline\Database\02_functions\P2K_SBCL.sql
+================================================================================
+Line   743: UPDATE p2k_be_elections bel
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_CK.sql
+================================================================================
+Line   364: ALTER TABLE P2K_BE_ELECTIONS
+Line   372: ALTER TABLE P2K_BE_ELECTIONS
+Line   380: ALTER TABLE P2K_BE_ELECTIONS
+Line   388: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_PK.sql
+================================================================================
+Line   264: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_UK.sql
+================================================================================
+Line   224: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_FK.sql
+================================================================================
+Line  1803: ALTER TABLE P2K_BE_ELECTIONS
+Line  1810: ALTER TABLE P2K_BE_ELECTIONS
+Line  1817: ALTER TABLE P2K_BE_ELECTIONS
+Line  1824: ALTER TABLE P2K_BE_ELECTIONS
+Line  1831: ALTER TABLE P2K_BE_ELECTIONS
+Line  1838: ALTER TABLE P2K_BE_ELECTIONS
+Line  1845: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_UK_NO_SITE.sql
+================================================================================
+Line   255: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_UNPILOT_AND_AT.sql
+================================================================================
+Line    47: delete from p2k_be_elections;
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_UNPILOT.sql
+================================================================================
+Line    49: delete from p2k_be_elections;
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_UNPILOT_ALL.sql
+================================================================================
+Line    53: delete from p2k_be_elections;
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_UNPILOT_AND_AT_PER_ENTITY.sql
+================================================================================
+Line    66: DELETE FROM p2k_be_elections
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_DDL_TAB.sql
+================================================================================
+Line  2654: CREATE TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\manual\database_setup\DB_UNIQUE_KEYS.sql
+================================================================================
+Line   717: ALTER TABLE P2K_BE_ELECTIONS DROP CONSTRAINT P2K_BEL_UK1;
+Line   720: ALTER TABLE P2K_BE_ELECTIONS
+
+================================================================================
+File: C:\neogov\highline\Database\04_stored_procedures\10_procedures\P2K_SBELECT_OE.sql
+================================================================================
+Line   295: --     DELETE FROM p2k_be_elections   -- 20001010
+Line   298: DELETE FROM p2k_be_elections bel
+Line   607: INSERT INTO  p2k_be_elections
+Line   744: INSERT INTO p2k_be_elections
+Line  1080: DELETE FROM p2k_be_elections
+
+================================================================================
+File: C:\neogov\highline\Database\04_stored_procedures\10_procedures\P2K_SBELECT.sql
+================================================================================
+Line   282: DELETE FROM p2k_be_elections
+Line   307: --     DELETE FROM p2k_be_elections   -- 20001010
+Line   310: DELETE FROM p2k_be_elections bel
+Line   587: INSERT INTO  p2k_be_elections
+Line   700: INSERT INTO p2k_be_elections
+Line   856: INSERT INTO p2k_be_elections
+Line   966: INSERT INTO  p2k_be_elections
+Line  1113: INSERT INTO p2k_be_elections
+Line  1401: DELETE FROM p2k_be_elections
+
+================================================================================
+File: C:\neogov\highline\Database\04_stored_procedures\20_packages\P2K_PBGEN.sql
+================================================================================
+Line  4218: UPDATE p2k_be_elections
+Line  5238: DELETE FROM p2k_be_elections bel
+Line  5641: INSERT INTO  p2k_be_elections
+Line  5763: UPDATE p2k_be_elections bel
+Line  5817: DELETE FROM p2k_be_elections
+Line  6006: DELETE FROM p2k_be_elections bel

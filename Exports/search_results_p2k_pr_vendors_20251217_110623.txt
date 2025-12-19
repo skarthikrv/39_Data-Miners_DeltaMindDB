@@ -1,0 +1,43 @@
+Database Script Search Results
+================================================================================
+
+
+================================================================================
+File: C:\HRIS-REPO\highline\Database\manual\database_setup\DDL_PVN_20221031.sql
+================================================================================
+Line    13: P2K_PR_VENDORS       		- TABLE CREATE
+Line    36: PROMPT CREATE TABLE P2K_PR_VENDORS WHEN TABLE NOT EXIST;;
+Line    43: WHERE TABLE_NAME = 'P2K_PR_VENDORS';
+Line    46: 'CREATE TABLE "P2K"."P2K_PR_VENDORS"
+Line   103: WHERE TABLE_NAME = 'P2K_PR_VENDORS';
+Line   106: 'COMMENT ON TABLE "P2K"."P2K_PR_VENDORS"  IS ''Holds all information on any given vendor.''';
+Line   114: WHERE TABLE_NAME = 'P2K_PR_VENDORS';
+Line   117: 'CREATE INDEX "P2K"."P2K_PVN_DIF_FK1_FRGN" ON "P2K"."P2K_PR_VENDORS" ("DIF_ID")
+Line   130: WHERE TABLE_NAME = 'P2K_PR_VENDORS';
+Line   133: 'CREATE INDEX "P2K"."P2K_PVN_DSP_FK1_FRGN" ON "P2K"."P2K_PR_VENDORS" ("DSP_ID")
+Line   144: ON P2K_PR_VENDORS
+Line   171: IF P2K_PMLOGGING.CHECK_TABLE_LOGGING('P2K_PR_VENDORS', v_mtd_id, NVL(:new.id,:old.id)) THEN
+Line   221: --CMG20220118-HIT255-Add new column DIF_ID to P2K_PR_VENDORS
+Line   232: ON P2K_PR_VENDORS
+Line   259: ON P2K_PR_VENDORS
+Line   266: where table_name = 'P2K_PR_VENDORS') loop
+Line   278: ON P2K_PR_VENDORS
+Line   295: GRANT DELETE ON "P2K"."P2K_PR_VENDORS" TO "P2K_USER";
+Line   296: GRANT INSERT ON "P2K"."P2K_PR_VENDORS" TO "P2K_USER";
+Line   297: GRANT SELECT ON "P2K"."P2K_PR_VENDORS" TO "P2K_USER";
+Line   298: GRANT UPDATE ON "P2K"."P2K_PR_VENDORS" TO "P2K_USER";
+
+================================================================================
+File: C:\HRIS-REPO\highline\Database\04_stored_procedures\10_procedures\P2K_SPPGUNDISB.sql
+================================================================================
+Line   350: -- p2k_pr_vendors pvn        --20201130 -- rem EC20220113 rem vendor table changes
+
+================================================================================
+File: C:\HRIS-REPO\highline\Database\04_stored_procedures\20_packages\P2K_PEEF.sql
+================================================================================
+Line   385: FROM P2K_PR_VENDORS pvn
+
+================================================================================
+File: C:\HRIS-REPO\highline\Database\04_stored_procedures\20_packages\P2K_PPPHF.sql
+================================================================================
+Line   431: FROM P2K_PR_VENDORS pvn

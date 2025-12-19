@@ -1,0 +1,21 @@
+Bitbucket Search Results
+================================================================================
+
+Search Term: p2k_pr_vendors
+Search Type: table
+Branch: develop
+Mode: saas
+Folder: manual
+
+Total Matches: 1
+Files Matched: 1
+
+================================================================================
+
+
+================================================================================
+File: Database/manual/scripts/0140-PAY-112-Create-vendor-table-and-the-form/DDL-P2K_PR_VENDORS-gen-triggers.sql
+URL: https://bitbucket.neogov.com/projects/HIG/repos/highline/browse/Database/manual/scripts/0140-PAY-112-Create-vendor-table-and-the-form/DDL-P2K_PR_VENDORS-gen-triggers.sql?at=refs/heads/develop
+Modified By: Martin Hoerchner
+================================================================================
+Line     0: CREATE TABLE "P2K"."P2K_PR_VENDORS"
